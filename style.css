@@ -1,0 +1,41 @@
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 35px 30px;
+  max-width: 400px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+
+.card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.heart { font-size: 40px; margin-bottom: 10px; animation: beat 1s infinite; }
+@keyframes beat { 0%,100%{transform:scale(1);}50%{transform:scale(1.2);} }
+
+.love-btn {
+  padding: 12px 28px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg,#ff5f9e,#ff8fab);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
